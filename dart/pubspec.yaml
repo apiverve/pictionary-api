@@ -1,6 +1,6 @@
 name: apiverve_pictionary
 description: "Pictionary Generator creates random drawing prompts filtered by difficulty level for the classic Pictionary sketching game."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/pictionary?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/pictionary-api/tree/main/dart
 

@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_pictionary: ^1.2.6
+  apiverve_pictionary: ^1.2.7
 ```
 
 Then run:
